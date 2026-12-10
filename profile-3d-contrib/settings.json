@@ -1,7 +1,13 @@
 {
   "type": "rainbow",
   "backgroundColor": "#0d1117",
+  "foregroundColor": "#c9d1d9",
+  "strongColor": "#39d353",
+  "weakColor": "#484f58",
   "radarColor": "#2da44e",
   "growingAnimation": true,
-  "contribColors": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+  "saturation": "80%",
+  "contribLightness": ["12%", "24%", "36%", "48%", "60%"],
+  "duration": "10s",
+  "hueRatio": -7
 }
